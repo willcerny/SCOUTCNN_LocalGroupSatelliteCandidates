@@ -20,8 +20,10 @@ Contributors, listed alphabetically: William Cerny (Yale University), Alex Drlic
 
 Associated with Zenodo Repository: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25443689.svg)](https://doi.org/10.5281/zenodo.25443689)
 
-Plain text:
-  Positions (J2000, RA Dec in degrees):
+--------------------
+Plain text Version:
+
+Positions (J2000, RA Dec in degrees):
   Indus C, SCOUT J2039-5213, 309.836 -52.220
   
   SCOUT 1, SCOUT J0301-7124, 45.394 -71.404
