@@ -16,7 +16,7 @@ In SCOUT_Candidate_Properties.csv, we provide a machine-readable table with basi
 
 
 Contributors, listed alphabetically: William Cerny (Yale University), Alex Drlica-Wagner (University of Chicago, Fermi National Accelerator Laboratory), Peter Ferguson (University of Washington), Marla Geha (Yale University), Alexander Ji (University of Chicago), Burçin Mutlu-Pakdil
-(Dartmouth College), Andrew Pace (University of Virginia), Aashay Pai (University of Chicago), David Sand (University of Arizona) Chin Yi Tan (University of Chicago)
+(Dartmouth College), Andrew Pace (University of Virginia), Aashay Pai (University of Chicago), David Sand (University of Arizona), Chin Yi Tan (University of Washington)
 
 Associated with Zenodo Repository: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25443689.svg)](https://doi.org/10.5281/zenodo.25443689)
 
