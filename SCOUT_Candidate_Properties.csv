@@ -1,0 +1,8 @@
+name,constellation,iau_name,ts,confidence,ra_deg,dec_deg,distance_kpc,distance_kpc_err_plus,distance_kpc_err_minus,a_h_arcmin,a_h_arcmin_err_plus,a_h_arcmin_err_minus,a_h_pc,a_h_pc_err_plus,a_h_pc_err_minus
+Indus C,Indus,SCOUT J2039-5213,100,Highest,309.836,-52.22,560,10,20,0.9,0.3,0.3,140,50,50
+SCOUT 1,Hydrus,SCOUT J0301-7124,69,High,45.394,-71.404,50,4,5,0.4,0.2,0.2,6,2,3
+SCOUT 2,Microscopium,SCOUT J2039-3850,58,High,309.809,-38.836,48,6,5,0.5,0.2,0.2,6,2,4
+SCOUT 3,Pegasus,SCOUT J2346+2757,96,High,356.636,27.96,44,3,4,1.0,0.2,0.3,13,3,4
+SCOUT 4,Volans,SCOUT J0717-6437,44,Medium,109.479,-64.623,34,4,13,0.14,0.04,0.07,2,1,1
+SCOUT 5,Centaurus,SCOUT J1450-3011,73,High,222.54,-30.188,63,8,9,0.3,0.1,0.1,6,2,2
+Aquarius E,Aquarius,SCOUT J2301-2015,165,Highest,345.432,-20.263,610,10,10,1.2,0.2,0.3,220,40,50
