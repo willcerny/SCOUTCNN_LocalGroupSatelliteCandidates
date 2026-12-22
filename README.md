@@ -23,9 +23,15 @@ Associated with Zenodo Repository: [![DOI](https://zenodo.org/badge/DOI/10.5281/
 Plain text:
   Positions (J2000, RA Dec in degrees):
   Indus C, SCOUT J2039-5213, 309.836 -52.220
+  
   SCOUT 1, SCOUT J0301-7124, 45.394 -71.404
+  
   SCOUT 2, SCOUT J2039-3850, 309.809 -38.836
+  
   SCOUT 3, SCOUT J2346+2757, 356.636 +27.960
+  
   SCOUT 4, SCOUT J0717-6437, 109.479 -64.623
+  
   SCOUT 5, SCOUT J1450-3011, 222.540 -30.188
+  
   Aquarius E, SCOUT J2301-2015, 345.432 -20.263
